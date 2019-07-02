@@ -14,7 +14,7 @@
 # Android
 - Require API > 21 (Android 5.0).
 - Add `res\android\styles_translucent.xml` to Deployment, and set `Remote Path` to `res\values-v19\`.   
-[deploy](images/deploy.jpg)
+![deploy](images/deploy.jpg)
 
 # iOS
 Actually in iOS status color is Fill of current form. But you still have to call these code.
